@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Călătorie în lumea lui Alexandru Macedon · Clasa a V-a</title>
+<style>
+:root{--navy:#172f50;--blue:#284e73;--gold:#bd8b4a;--cream:#fbf6eb;--ink:#243247;--muted:#69778a;--line:#e7dfd2;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#f2f5f8;color:var(--ink);font:16px/1.7 'Trebuchet MS',Arial,sans-serif}
+.hero{min-height:450px;background:var(--navy);color:white;position:relative;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,31,53,.86),rgba(13,31,53,.25) 70%,rgba(13,31,53,.12))}
+.hero-content{position:relative;z-index:1;max-width:1120px;margin:auto;padding:78px 24px 70px}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#f6dba9;font-weight:800}
+h1{font-family:Georgia,serif;font-size:clamp(36px,6vw,66px);line-height:1.04;max-width:690px;margin:17px 0}
+.hero p{font-size:18px;max-width:570px;color:#f5eee4}
+.hero-cta{display:inline-flex;margin-top:16px;padding:12px 19px;border-radius:28px;background:#d7ad6d;color:#1b2e45;text-decoration:none;font-weight:800}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:12px 16px;display:flex;gap:8px;overflow-x:auto}
+.navbtn{white-space:nowrap;text-decoration:none;color:var(--navy);border:1px solid #dfe5eb;border-radius:22px;padding:8px 13px;font-size:13px;font-weight:700;background:white}
+.navbtn:hover,.navbtn:focus{background:var(--navy);color:white}
+.wrap{max-width:1040px;margin:28px auto 70px;padding:0 18px}
+.welcome{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:0 12px 34px rgba(28,53,80,.06);margin-bottom:20px}
+.welcome strong{color:var(--navy)}
+.panel{display:none;position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px clamp(20px,4vw,42px);margin:18px 0;box-shadow:0 12px 34px rgba(28,53,80,.055);scroll-margin-top:82px;min-height:260px}
+.panel:target{display:block;animation:appear .25s ease}
+.panel:first-of-type{display:block}
+body:has(.panel:target) .panel:first-of-type{display:none}
+.section-icon{font-size:35px;float:right;background:#f8efdf;border-radius:15px;width:58px;height:58px;display:grid;place-items:center}
+.eyebrow{font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:900;margin-top:5px}
+h2{font:700 clamp(25px,4vw,34px)/1.2 Georgia,serif;color:var(--navy);margin:7px 0 20px}
+h3{color:var(--blue);margin:12px 0 4px}
+p{margin:11px 0}
+.callout,.fact{background:#f5f0e5;border-left:4px solid var(--gold);padding:15px 17px;border-radius:10px;margin:18px 0}
+.steps{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:12px;color:#72552f}
+.battle,.task{border:1px solid var(--line);border-radius:13px;padding:13px 16px;margin:12px 0;background:#fcfbf8}
+.battle h3{margin:0 0 3px}.battle p,.task p{margin:3px 0}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:14px 0}
+.timeline div{background:#edf3f8;border-radius:12px;padding:13px;display:flex;flex-direction:column}
+.timeline strong{color:var(--navy)}.timeline span{font-size:13px}
+.hint{font-size:13px;color:var(--muted);background:#f5f7f9;padding:10px 13px;border-radius:9px}
+.dictionary{display:grid;grid-template-columns:minmax(130px, .7fr) 2fr;gap:0;margin:0}
+.dictionary dt,.dictionary dd{padding:11px 12px;border-bottom:1px solid var(--line);margin:0}
+.dictionary dt{font-weight:800;color:var(--navy);background:#f5f8fb}
+.fun li{padding:8px 0}
+.button{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:24px;font-weight:800;margin:10px 0}
+.primary{background:var(--navy);color:white}
+.sources li{padding:8px 0}
+footer{text-align:center;background:var(--navy);color:#e8edf2;padding:25px 16px;font-size:12px}
+@keyframes appear{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.hero{min-height:410px}.hero-content{padding-top:55px}.hero img{object-position:58% center}.dictionary{grid-template-columns:1fr}.dictionary dt{border-bottom:0;padding-bottom:2px}.dictionary dd{padding-top:3px}}
+</style></head>
+<body>
+<header class="hero"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Alexander_Mosaic_detail_of_Alexander_the_Great.jpg" alt="Detaliu din mozaicul antic al lui Alexandru cel Mare, descoperit la Pompei"> alt="Ilustrație istorică despre Alexandru Macedon și lumea antică">
+<div class="hero-content"><div class="kicker">Blog educațional · Istorie · Clasa a V-a</div>
+<h1>Călătorie în lumea lui Alexandru Macedon</h1>
+<p>Descoperă un rege, urmărește marile bătălii și află cum s-au întâlnit culturile în lumea elenistică.</p>
+<a class="hero-cta" href="#start">Începe aventura&nbsp; →</a></div></header>
+<div class="topbar"><nav class="nav"><a class="navbtn" href="#start">Acasă</a><a class="navbtn" href="#alexandru">Alexandru</a><a class="navbtn" href="#armata">Armata</a><a class="navbtn" href="#batalii">Bătălii</a><a class="navbtn" href="#elenism">Lumea elenistică</a><a class="navbtn" href="#dictionar">Dicționar</a><a class="navbtn" href="#curiozitati">Curiozități</a><a class="navbtn" href="#surse">Surse</a></nav></div>
+<main class="wrap">
+<div class="welcome"><strong>Bine ai venit, mic explorator!</strong><br>Apasă butoanele de mai sus pentru a naviga prin lecție. Citește pe rând, observă anii și numele importante,.</div>
+<section class="panel" id="start"><div class="section-icon">🏛️</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Bun venit, exploratorule!</h2>
+<p>Pregătește-te pentru o călătorie în lumea antică! În această lecție vei descoperi cine a fost Alexandru Macedon, cum s-a extins regatul său și ce s-a întâmplat când cultura greacă a întâlnit culturile Orientului.</p>
+
+<p>Citește articolele și urmărește anii importanți pentru a înțelege domnia lui Alexandru Macedon și formarea lumii elenistice.</p>
+</section><section class="panel" id="alexandru"><div class="section-icon">👑</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Cine a fost Alexandru Macedon?</h2>
+<p>Alexandru Macedon, cunoscut și ca Alexandru cel Mare, a fost regele Macedoniei. S-a născut în anul <strong>356 î.Hr.</strong> și a fost fiul regelui <strong>Filip al II-lea</strong>.</p>
+<p>În anul <strong>336 î.Hr.</strong>, Alexandru a devenit rege. A condus armata macedoneană în campanii îndepărtate și a cucerit teritorii întinse, inclusiv părți ale Imperiului Persan.</p>
+<p>Alexandru a murit în anul <strong>323 î.Hr.</strong>, la Babilon. După moartea sa, imperiul nu a rămas unit, iar teritoriile au fost împărțite între conducătorii săi.</p>
+<div class="fact"><strong>De reținut:</strong> Tatăl său a fost Filip al II-lea · A devenit rege în 336 î.Hr. · A murit în 323 î.Hr.</div>
+</section><section class="panel" id="armata"><div class="section-icon">🛡️</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Armata macedoneană</h2>
+<p>Armata lui Alexandru era bine organizată și cuprindea mai multe categorii de luptători. Un element cunoscut era <strong>falanga macedoneană</strong>, o formație de infanterie în care soldații acționau împreună, în rânduri organizate.</p>
+<p>Armata includea și cavalerie, care avea un rol important în campanii. Reușita unei armate depindea de organizare, disciplină, pregătire și colaborarea dintre diferitele grupuri.</p>
+<p>Imaginea principală prezintă un detaliu din celebrul mozaic al lui Alexandru, descoperit în Casa Faunului din Pompei. Mozaicul este o reprezentare artistică antică, realizată la mult timp după viața regelui, nu un portret fotografic contemporan.</p>
+<div class="fact"><strong>Cuvânt-cheie:</strong> Falanga – formație militară organizată în rânduri compacte.</div>
+</section><section class="panel" id="batalii"><div class="section-icon">⚔️</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Pe urmele marilor bătălii</h2>
+<div class="battle"><h3>Granicus · 334 î.Hr.</h3><p>O victorie importantă a lui Alexandru împotriva perșilor în Asia Mică.</p></div>
+<div class="battle"><h3>Issos · 333 î.Hr.</h3><p>Alexandru a învins armata regelui persan Darius al III-lea.</p></div>
+<div class="battle"><h3>Gaugamela · 331 î.Hr.</h3><p>O victorie decisivă care a slăbit puterea Imperiului Persan.</p></div>
+<h3>Linia timpului</h3>
+<div class="timeline">
+<div><strong>336 î.Hr.</strong><span>Alexandru devine rege</span></div>
+<div><strong>334 î.Hr.</strong><span>Granicus</span></div>
+<div><strong>333 î.Hr.</strong><span>Issos</span></div>
+<div><strong>331 î.Hr.</strong><span>Gaugamela</span></div>
+<div><strong>323 î.Hr.</strong><span>Moartea lui Alexandru</span></div>
+</div>
+<p class="hint">Atenție! Pentru anii î.Hr., numerele scad pe măsură ce timpul înaintează: 334 î.Hr. este după 336 î.Hr.</p>
+</section><section class="panel" id="elenism"><div class="section-icon">🌍</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Ce este sinteza elenistică?</h2>
+<p>După cuceririle lui Alexandru, regiuni diferite au intrat în legătură unele cu altele. Oamenii au făcut schimb de produse, idei, limbi, obiceiuri și forme de artă.</p>
+<p><strong>Cultura greacă</strong> s-a răspândit în multe teritorii. În același timp, grecii au intrat în contact cu tradițiile popoarelor din Orient.</p>
+<p><strong>Sinteza elenistică</strong> înseamnă îmbinarea unor elemente ale culturii grecești cu elemente ale culturilor orientale. Au existat influențe reciproce.</p>
+<div class="fact"><strong>Exemplu:</strong> În orașele lumii elenistice puteau fi întâlnite limba și educația greacă, alături de tradiții și influențe locale.</div>
+</section><section class="panel" id="dictionar"><div class="section-icon">📚</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Micul dicționar al istoricului</h2>
+<dl class="dictionary">
+<dt>Macedonia</dt><dd>Regat antic din nordul Greciei, condus de Filip al II-lea și apoi de Alexandru.</dd>
+<dt>Rege</dt><dd>Conducătorul unui regat.</dd>
+<dt>Imperiu</dt><dd>Stat întins, care cuprinde mai multe teritorii și popoare.</dd>
+<dt>Campanie militară</dt><dd>Serie de acțiuni ale unei armate pentru atingerea unui scop militar.</dd>
+<dt>Bătălie</dt><dd>Confruntare între două sau mai multe armate.</dd>
+<dt>Î.Hr.</dt><dd>Prescurtare pentru „înainte de Hristos”.</dd>
+<dt>Elenistic</dt><dd>Termen care descrie lumea formată prin răspândirea și întâlnirea culturii grecești cu alte culturi.</dd>
+</dl>
+</section><section class="panel" id="curiozitati"><div class="section-icon">✨</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Știați că…?</h2>
+<ul class="fun">
+<li>Alexandru a devenit rege la o vârstă tânără, în anul 336 î.Hr.</li>
+<li>Campaniile sale au ajuns până în Egipt și în regiuni din Asia.</li>
+<li>Alexandria din Egipt a devenit unul dintre cele mai cunoscute centre ale lumii elenistice.</li>
+<li>După moartea lui Alexandru, conducătorii armatei sale au împărțit teritoriile imperiului.</li>
+</ul>
+<p><strong>Întrebare de gândire:</strong> Cum crezi că au putut oamenii din regiuni îndepărtate să schimbe idei și obiceiuri între ei?</p>
+</section><section class="panel" id="surse"><div class="section-icon">🔎</div><div class="eyebrow">JURNAL DE ISTORIE</div><h2>Surse și explorare</h2>
+<ul class="sources">
+<li><a href="https://ro.wikipedia.org/wiki/Alexandru_cel_Mare" target="_blank" rel="noopener">Wikipedia (română) – Alexandru cel Mare</a></li>
+<li><a href="https://www.manual.digital/75142.txt.htm" target="_blank" rel="noopener">Manual digital de Istorie, clasa a V-a – Bogdan Teodorescu și Cristina Hornoiu, Editura ALL (lecția despre Alexandru Macedon și sinteza elenistică)</a></li>
+<li><a href="https://www.manual.digital/04478.txt.htm" target="_blank" rel="noopener">Manual digital de Istorie, clasa a V-a – Elvira Rotundu și Carmen Tomescu-Stachie, Editura Corint</a></li>
+<li><a href="https://manuale.edu.ro/" target="_blank" rel="noopener">Ministerul Educației – platforma Manuale școlare digitale</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great.jpg" target="_blank" rel="noopener">Wikimedia Commons – fotografia mozaicului antic (sursa imaginii principale)</a></li>
+</ul>
+<p>Sursele includ materiale de documentare în limba română și manuale școlare aprobate pentru nivelul clasei a V-a. Pentru informații istorice, compară datele din mai multe surse și acordă prioritate manualelor și lucrărilor de specialitate.</p>
+</section>
+</main>
+<footer>Material didactic · „Alexandru Macedon și sinteza elenistă” · Clasa a V-a</footer>
+</body></html>
